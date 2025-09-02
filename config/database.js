@@ -1,0 +1,1 @@
+const url = "mongodb+srv://danilopino_db_user:<db_password>@cluster0.0z2o16x.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
