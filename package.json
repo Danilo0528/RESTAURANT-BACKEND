@@ -15,6 +15,9 @@
     "rest"
   ],
   "author": "Danilo and Cristian",
-  "license": "ISC"
-  
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  }
 }
